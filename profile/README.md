@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="TASVA.EV — Plug. Charge. Go." width="100%">
+  <a href="https://tasva-ev.in"><img src="./assets/cover.webp" alt="TASVA.EV — Plug. Charge. Go. India's high-power EV charging network for cars and heavy fleets." width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,48 +10,18 @@
   <a href="https://www.facebook.com/tasvaev"><img alt="Facebook" src="https://img.shields.io/badge/tasvaev-020027?style=for-the-badge&logo=facebook&logoColor=1E9DFF"></a>
 </p>
 
-<h3 align="center">Range anxiety? Never heard of her. ⚡</h3>
+<br>
 
----
+<img src="./assets/what-we-do.webp" alt="What we do: Capacity first. Cars to big rigs. TASVA Prana. Fast, not fancy." width="100%">
 
-### What we do
+<br>
 
-**TASVA.EV** builds India's high-power EV charging network for passenger cars and heavy fleets.
-We deploy charging capacity at scale, along the highways where it matters most.
+<img src="./assets/how-it-works.webp" alt="How it works: Arrive, Plug, Charge, Go." width="100%">
 
-| | |
-|---|---|
-| 🔌 **Capacity first** | We build the megawatts first, so drivers find a free charger. |
-| 🚛 **Cars to big rigs** | One network for daily drivers and heavy freight fleets. |
-| 🧠 **Our own platform** | Every site runs on **TASVA Prana**, the charging platform we build in-house. |
-| ⏱️ **Fast, not fancy** | No lounge needed. You charge, then you leave. |
+<br>
 
-> *Big rigs. Bigger amps.*
-
-### How it works
-
-```mermaid
-flowchart LR
-    A([🚗 Arrive]) --> B([🔌 Plug])
-    B --> C([⚡ Charge])
-    C --> D([🛣️ Go])
-    style A fill:#020027,stroke:#1E9DFF,color:#ffffff
-    style B fill:#020027,stroke:#1E9DFF,color:#ffffff
-    style C fill:#020027,stroke:#A8E823,color:#ffffff
-    style D fill:#020027,stroke:#E8420A,color:#ffffff
-```
-
-### Built in-house
-
-Our code lives here. It is private, built with care, and tested hard,
-because charging infrastructure only works when its software never stops.
-
-### Get in touch
-
-📧 **contact@tasva-ev.in** · 🌐 **[tasva-ev.in](https://tasva-ev.in)** · 📍 Hyderabad, India
-
----
+<a href="https://tasva-ev.in"><img src="./assets/footer.webp" alt="Built in-house. Plug. Charge. Go. contact@tasva-ev.in · tasva-ev.in" width="100%"></a>
 
 <p align="center">
-  <sub>© TAS-VA.EV Charging Stations Private Limited · All rights reserved.</sub>
+  <sub>© TAS-VA.EV Charging Stations Private Limited · Hyderabad, India · All rights reserved.</sub>
 </p>
